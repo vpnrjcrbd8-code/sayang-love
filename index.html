@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Kado Spesial Untukmu ❤️</title>
+    <title>Kado Kasih Sayang Spesial ❤️</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -15,41 +15,63 @@
             --ink: #4A3B38;
             --muted: #7D6864;
         }
-        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
         body {
             font-family: 'Plus Jakarta Sans', sans-serif;
             background: radial-gradient(circle at top right, #FCEEE9 0%, #FDF8F5 48%, #F6E6DF 100%);
             color: var(--ink);
             margin: 0;
             min-height: 100vh;
+            display: flex;
+            flex-direction: column;
             overflow-x: hidden;
             user-select: none;
         }
-        .font-serif-title { font-family: 'Playfair Display', serif; }
-        .font-script { font-family: 'Caveat', cursive; }
+
+        .font-serif-title {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .font-script {
+            font-family: 'Caveat', cursive;
+        }
 
         @keyframes floatSlow {
             0%, 100% { transform: translateY(0px); }
             50% { transform: translateY(-8px); }
         }
-        .animate-float { animation: floatSlow 3.6s ease-in-out infinite; }
+
+        .animate-float {
+            animation: floatSlow 3.5s ease-in-out infinite;
+        }
 
         @keyframes heartbeat {
             0%, 100% { transform: scale(1); }
             50% { transform: scale(1.14); }
         }
-        .animate-heart { animation: heartbeat 1.6s ease-in-out infinite; }
+
+        .animate-heart {
+            animation: heartbeat 1.6s ease-in-out infinite;
+        }
 
         @keyframes fadeUp {
-            from { opacity: 0; transform: translateY(14px) scale(0.96); }
+            from { opacity: 0; transform: translateY(14px) scale(0.97); }
             to { opacity: 1; transform: translateY(0) scale(1); }
         }
-        .screen-enter { animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+        .screen-enter {
+            animation: fadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
 
         .card-romantic {
-            background: rgba(255, 253, 251, 0.92);
+            background: rgba(255, 253, 251, 0.94);
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(229, 152, 155, 0.42);
+            border: 1px solid rgba(229, 152, 155, 0.45);
             box-shadow: 0 18px 40px -14px rgba(181, 101, 118, 0.22);
         }
 
@@ -60,12 +82,19 @@
 
         .btn-primary {
             background: linear-gradient(135deg, #D9828B 0%, #B56576 100%);
-            color: #fff;
+            color: #FFFFFF;
             box-shadow: 0 10px 22px -6px rgba(181, 101, 118, 0.5);
             transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
-        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 26px -6px rgba(181, 101, 118, 0.6); }
-        .btn-primary:active { transform: scale(0.97); }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 26px -6px rgba(181, 101, 118, 0.6);
+        }
+
+        .btn-primary:active {
+            transform: scale(0.97);
+        }
 
         .btn-secondary {
             background: #FFF5F5;
@@ -73,8 +102,14 @@
             border: 1.5px solid #EBC1C6;
             transition: background 0.2s ease, transform 0.2s ease;
         }
-        .btn-secondary:hover { background: #FCE8EA; }
-        .btn-secondary:active { transform: scale(0.97); }
+
+        .btn-secondary:hover {
+            background: #FCE8EA;
+        }
+
+        .btn-secondary:active {
+            transform: scale(0.97);
+        }
 
         /* Sliding Puzzle 3x3 */
         .puzzle-grid {
@@ -91,6 +126,7 @@
             margin: 0 auto;
             box-shadow: inset 0 2px 6px rgba(74, 59, 56, 0.12), 0 10px 24px rgba(181, 101, 118, 0.15);
         }
+
         .puzzle-tile {
             border-radius: 10px;
             background-repeat: no-repeat;
@@ -98,15 +134,22 @@
             transition: transform 0.16s ease, box-shadow 0.2s ease;
             box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
         }
-        .puzzle-tile:active { transform: scale(0.95); }
+
+        .puzzle-tile:active {
+            transform: scale(0.95);
+        }
+
         .puzzle-tile.empty {
-            background: rgba(253, 248, 245, 0.55) !important;
+            background: rgba(253, 248, 245, 0.6) !important;
             box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.06);
             cursor: default;
         }
-        .puzzle-tile.solved { box-shadow: 0 0 14px rgba(212, 175, 55, 0.75); }
 
-        /* Polaroid */
+        .puzzle-tile.solved {
+            box-shadow: 0 0 14px rgba(212, 175, 55, 0.75);
+        }
+
+        /* Bingkai Polaroid */
         .polaroid {
             background: #FFFFFF;
             padding: 13px 13px 40px 13px;
@@ -116,46 +159,54 @@
             transform: rotate(-1.5deg);
             transition: transform 0.3s ease;
         }
-        .polaroid:hover { transform: rotate(0deg) scale(1.02); }
 
-        /* Voucher */
+        .polaroid:hover {
+            transform: rotate(0deg) scale(1.02);
+        }
+
+        /* Kartu Kupon */
         .voucher {
             background: linear-gradient(135deg, #FFFDFB 0%, #FDF1F2 100%);
             border: 1.5px dashed #DFA3AA;
             transition: all 0.25s ease;
         }
+
         .voucher.claimed {
             background: linear-gradient(135deg, #F9ECEE 0%, #F2DFE2 100%);
             border-style: solid;
             border-color: var(--gold);
-    <!-- Audio Utama: Kamu Kado Paling Indah (Ruang Temaram • 90 BPM Bedroom Pop / Indie R&B) -->
+        }
+    </style>
+</head>
+<body>
+    <!-- Elemen Audio Utama: Kamu Kado Paling Indah (Ruang Temaram • 90 BPM) -->
     <audio id="bgMusic" loop preload="auto">
         <source src="Kamu Kado Paling Indah.mp3" type="audio/mpeg">
         <source src="lagu_romantis.mp3" type="audio/mpeg">
         <source src="lagu_romantis.wav" type="audio/wav">
     </audio>
-    <input id="audioFilePicker" type="file" accept="audio/*" class="hidden" onchange="onLocalAudioChosen(event)">
+    <input id="audioFilePicker" type="file" accept="audio/*" class="hidden">
 
-    <!-- Kanvas Efek Partikel & Konfeti Hati -->
+    <!-- Kanvas Efek Kelopak & Hati Latar Belakang -->
     <canvas id="fxCanvas" class="fixed inset-0 pointer-events-none z-0"></canvas>
 
     <!-- Header Ringkas -->
     <header class="relative z-20 w-full max-w-xl mx-auto px-4 pt-4 pb-1 flex items-center justify-between">
-        <div class="flex items-center gap-2 bg-white/80 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-[#E5989B]/40 shadow-xs">
+        <div class="flex items-center gap-2 bg-white/85 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-[#E5989B]/40 shadow-xs">
             <span class="text-sm animate-heart">❤️</span>
             <span id="stageBadge" class="text-xs font-semibold text-[#7D6864]">Kado Spesial</span>
         </div>
-        <button onclick="toggleAudio()" aria-label="Kontrol Musik"
-            class="flex items-center gap-1.5 bg-white/85 hover:bg-white backdrop-blur-md px-3.5 py-1.5 rounded-full border border-[#E5989B]/40 shadow-xs text-xs font-semibold text-[#4A3B38] cursor-pointer active:scale-95">
+        <button id="topSoundBtn" type="button" aria-label="Kontrol Musik"
+            class="flex items-center gap-1.5 bg-white/90 hover:bg-white backdrop-blur-md px-3.5 py-1.5 rounded-full border border-[#E5989B]/40 shadow-xs text-xs font-semibold text-[#4A3B38] cursor-pointer active:scale-95">
             <span id="topSoundIcon">🔇</span>
             <span id="topSoundText">Musik: Off</span>
         </button>
     </header>
 
-    <!-- Kontrol Musik Melayang: Kamu Kado Paling Indah (Ruang Temaram) -->
-    <div id="floatingPlayer" class="hidden fixed bottom-3.5 right-3.5 z-30 bg-white/95 backdrop-blur-md rounded-2xl p-3 shadow-xl border border-[#E5989B]/55 max-w-[315px] w-[calc(100%-1.75rem)] sm:w-auto">
+    <!-- Pemutar Musik Melayang: Kamu Kado Paling Indah -->
+    <div id="floatingPlayer" class="hidden fixed bottom-3.5 right-3.5 z-30 bg-white/95 backdrop-blur-md rounded-2xl p-3 shadow-xl border border-[#E5989B]/55 max-w-[320px] w-[calc(100%-1.75rem)] sm:w-auto">
         <div class="flex items-center gap-2.5">
-            <button onclick="toggleAudio()" aria-label="Play atau Pause"
+            <button id="miniPlayBtn" type="button" aria-label="Play atau Pause"
                 class="w-9 h-9 rounded-xl btn-primary flex items-center justify-center shrink-0 text-sm cursor-pointer">
                 <span id="miniPlayIcon">⏸️</span>
             </button>
@@ -165,7 +216,7 @@
                 <p id="lyricLineDisplay" class="text-[10px] italic text-[#4A3B38] truncate mt-0.5">"Lampu kamar temaram redup sendu..."</p>
                 <div class="flex items-center justify-between gap-2 mt-0.5">
                     <span id="audioSourceLabel" class="text-[9px] text-[#7D6864] truncate">90 BPM Bedroom Pop Synth</span>
-                    <button onclick="document.getElementById('audioFilePicker').click()"
+                    <button id="pickAudioBtn" type="button"
                         class="text-[9px] font-semibold text-[#B56576] hover:underline shrink-0 cursor-pointer">
                         📂 Pilih Lagu
                     </button>
@@ -177,7 +228,7 @@
     <!-- Konten Utama -->
     <main class="relative z-10 flex-grow flex items-center justify-center px-4 py-4 w-full max-w-xl mx-auto">
 
-        <!-- LAYAR 1: AMPLOP PEMBUKA -->
+        <!-- LAYAR 1: AMPLOP PEMBUKA (LANGSUNG TERLIHAT SAAT DIBUKA) -->
         <section id="screenWelcome" class="w-full max-w-md mx-auto text-center screen-enter">
             <div class="card-romantic rounded-3xl p-7 sm:p-9 relative overflow-hidden">
                 <div class="absolute top-3 left-3 w-7 h-7 border-t-2 border-l-2 border-[#D4AF37]/45 rounded-tl-xl"></div>
@@ -187,7 +238,7 @@
 
                 <p class="text-xs uppercase tracking-[0.2em] text-[#B56576] font-bold mb-2">Untuk Orang Tersayang</p>
                 <h1 class="font-serif-title text-3xl sm:text-4xl font-bold text-[#4A3B38] leading-tight mb-3">
-                    Sebuah Kado Kecil<br><span class="italic text-[#B56576]">Penuh Cinta</span>
+                    Sebuah Kado Kecil<br><span class="italic text-[#B56576]">Penuh Kasih Sayang</span>
                 </h1>
 
                 <!-- Amplop & Segel Lilin Hati -->
@@ -197,7 +248,7 @@
                             <path d="M0 0L104 72L208 0" stroke="#DF98A4" stroke-width="2" fill="rgba(255,255,255,0.35)"/>
                             <path d="M0 128L78 60M208 128L130 60" stroke="#E5989B" stroke-width="1.5"/>
                         </svg>
-                        <div class="wax-seal w-13 h-13 p-3 rounded-full flex items-center justify-center z-10 animate-heart border-2 border-white/50">
+                        <div class="wax-seal p-3 rounded-full flex items-center justify-center z-10 animate-heart border-2 border-white/50">
                             <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
                                 <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
                             </svg>
@@ -206,11 +257,11 @@
                 </div>
 
                 <p class="text-sm text-[#7D6864] leading-relaxed mb-6">
-                    Selesaikan dua permainan singkat di dalam amplop ini untuk membuka kejutan spesial dariku ✨
+                    Selesaikan dua permainan kecil di dalam amplop ini untuk membuka kejutan spesial dariku ✨
                 </p>
 
-                <button onclick="openGiftEnvelope()" class="btn-primary w-full py-3.5 px-6 rounded-2xl font-semibold text-base flex items-center justify-center gap-2 cursor-pointer">
-                    <span>Buka Kado</span>
+                <button id="openGiftBtn" type="button" class="btn-primary w-full py-3.5 px-6 rounded-2xl font-semibold text-base flex items-center justify-center gap-2 cursor-pointer">
+                    <span>Buka Kado Spesial</span>
                     <span>🎁</span>
                 </button>
             </div>
@@ -242,18 +293,18 @@
                 </div>
 
                 <div class="grid grid-cols-2 gap-2.5 max-w-[295px] mx-auto mt-3.5">
-                    <button onclick="togglePeek()" class="btn-secondary py-2.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
+                    <button id="peekBtn" type="button" class="btn-secondary py-2.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
                         <span>👁️</span>
                         <span id="peekLabel">Intip Foto</span>
                     </button>
-                    <button onclick="autoSolvePuzzle()" class="btn-secondary py-2.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
+                    <button id="autoSolveBtn" type="button" class="btn-secondary py-2.5 px-3 rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 cursor-pointer">
                         <span>🪄</span>
-                        <span>Selesaikan Otomatis</span>
+                        <span>Bantu Susun</span>
                     </button>
                 </div>
 
                 <div id="puzzleNextWrap" class="hidden mt-4 max-w-[295px] mx-auto">
-                    <button onclick="startStage2()" class="btn-primary w-full py-3 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer">
+                    <button id="toStage2Btn" type="button" class="btn-primary w-full py-3 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer">
                         <span>Lanjut ke Tahap 2</span>
                         <span>➡️</span>
                     </button>
@@ -261,22 +312,22 @@
             </div>
         </section>
 
-        <!-- LAYAR 3: TAHAP 2 - TANGKAP 8 HATI KENANGAN -->
+        <!-- LAYAR 3: TAHAP 2 - TANGKAP 10 HATI KENANGAN -->
         <section id="screenHearts" class="hidden w-full max-w-md mx-auto text-center">
             <div class="card-romantic rounded-3xl p-5 sm:p-6">
                 <span class="inline-block bg-[#FCE8EC] text-[#B56576] text-xs font-bold px-3 py-1 rounded-full mb-1.5">
-                    Tahap 2 dari 2 • Tangkap Hati Kenangan
+                    Tahap 2 dari 2 • Tangkap 10 Hati Kenangan
                 </span>
-                <h2 class="font-serif-title text-2xl font-bold text-[#4A3B38]">8 Alasan Aku Sayang Kamu</h2>
+                <h2 class="font-serif-title text-2xl font-bold text-[#4A3B38]">10 Alasan Aku Sayang Kamu</h2>
                 <p class="text-xs sm:text-sm text-[#7D6864] mt-1 mb-3">
-                    Sentuh atau klik 8 hati yang berjatuhan untuk mengisi meteran cinta 100%!
+                    Sentuh atau klik 10 hati yang berjatuhan untuk mengisi meteran cinta 100%!
                 </p>
 
                 <!-- Meteran Cinta -->
                 <div class="mb-3">
                     <div class="flex justify-between text-xs font-semibold mb-1 px-1">
                         <span class="text-[#B56576]">Meteran Cinta</span>
-                        <span id="loveMeterText" class="text-[#4A3B38]">0% (0/8)</span>
+                        <span id="loveMeterText" class="text-[#4A3B38]">0% (0/10)</span>
                     </div>
                     <div class="w-full h-3.5 bg-[#F4E1E4] rounded-full overflow-hidden p-0.5 border border-[#E5989B]/45">
                         <div id="loveMeterBar" class="h-full bg-gradient-to-r from-[#E5989B] via-[#B56576] to-[#D4AF37] rounded-full transition-all duration-300" style="width: 0%;"></div>
@@ -297,7 +348,7 @@
             </div>
         </section>
 
-        <!-- LAYAR 4: KEJUTAN UTAMA (POLAROID, SURAT CINTA & 3 KUPON) -->
+        <!-- LAYAR 4: KEJUTAN UTAMA (POLAROID, SURAT CINTA & KUPON) -->
         <section id="screenFinal" class="hidden w-full max-w-lg mx-auto pb-12">
             <div class="text-center mb-5">
                 <span class="inline-block bg-[#D4AF37]/20 text-[#967418] border border-[#D4AF37]/40 text-xs font-bold px-3.5 py-1 rounded-full mb-2">
@@ -334,10 +385,10 @@
                 </p>
             </div>
 
-            <!-- 3 Kupon Kasih Sayang -->
+            <!-- Kupon Kasih Sayang -->
             <div class="card-romantic rounded-3xl p-6 mb-6">
                 <div class="text-center mb-4">
-                    <h3 class="font-serif-title text-xl font-bold text-[#4A3B38]">🎟️ 3 Kupon Kasih Sayang</h3>
+                    <h3 class="font-serif-title text-xl font-bold text-[#4A3B38]">🎟️ Kupon Kasih Sayang</h3>
                     <p class="text-xs text-[#7D6864] mt-1">Ketuk kupon di bawah untuk mengklaim hadiahmu!</p>
                 </div>
                 <div id="voucherList" class="grid grid-cols-1 gap-3"></div>
@@ -345,11 +396,11 @@
 
             <!-- Tombol Simpan Kartu & Kirim Balasan -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <button onclick="saveMemoryCard()" class="btn-secondary py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer">
+                <button id="saveCardBtn" type="button" class="btn-secondary py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer">
                     <span>📸</span>
                     <span>Simpan Kartu</span>
                 </button>
-                <button onclick="sendWhatsApp()" class="btn-primary py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer">
+                <button id="sendWaBtn" type="button" class="btn-primary py-3.5 px-5 rounded-2xl font-semibold text-sm flex items-center justify-center gap-2 cursor-pointer">
                     <span>💬</span>
                     <span>Kirim Balasan</span>
                 </button>
@@ -363,13 +414,13 @@
         Dibuat khusus dengan sepenuh hati ❤️
     </footer>
 
-    <!-- Modal Notifikasi Custom (Tanpa alert) -->
+    <!-- Modal Notifikasi Custom (Tanpa alert/confirm) -->
     <div id="toastModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-xs">
         <div class="bg-[#FFFDFB] rounded-3xl max-w-sm w-full p-6 text-center shadow-2xl border border-[#E5989B] screen-enter">
             <div id="modalEmoji" class="text-4xl mb-2">💖</div>
             <h4 id="modalHeading" class="font-serif-title text-xl font-bold text-[#4A3B38] mb-2">Judul</h4>
             <p id="modalMessage" class="text-sm text-[#7D6864] leading-relaxed mb-5">Pesan</p>
-            <button onclick="closeToastModal()" class="btn-primary px-6 py-2.5 rounded-xl text-sm font-semibold w-full cursor-pointer">Tutup</button>
+            <button id="closeModalBtn" type="button" class="btn-primary px-6 py-2.5 rounded-xl text-sm font-semibold w-full cursor-pointer">Tutup</button>
         </div>
     </div>
 
@@ -377,649 +428,758 @@
     <canvas id="exportCanvas" class="hidden"></canvas>
 
     <script>
-        /* =====================================================================
-           2. SISTEM AUDIO "KAMU KADO PALING INDAH" (90 BPM BEDROOM POP / INDIE R&B)
-        ===================================================================== */
-        let audioCtx = null;
-        let isMusicPlaying = false;
-        let usingSynthFallback = false;
-        let synthInterval = null;
-        let lyricTimer = null;
-        let noteStep = 0;
-        let lyricIdx = 0;
-
-        // Bait lirik "Kamu Kado Paling Indah" — Album "Ruang Temaram"
-        const songLyrics = [
-            '"Lampu kamar temaram redup sendu / Bayang dirimu manis di cermin..."',
-            '"Hanya kamu satu satu / Indah yang selalu nyata / Dalam diam aku suka / Kamu kado paling indah"',
-            '"Di ruang temaram hangat terasa / Suaramu menenangkan resah di dada..."',
-            '"Dari semua hari yang berlalu / Kamu kado paling indah untukku."'
-        ];
-
-        // 90 BPM = 666.67 ms per ketukan (quarter note); groove hangat Bedroom Pop / Indie R&B
-        const BPM_90_MS = Math.round(60000 / 90);
-        const bedroomPopGroove = [
-            { lead: 523.25, bass: 130.81, pad: [392.00, 493.88, 659.25] }, // Cmaj7
-            { lead: 659.25, bass: 130.81, pad: [392.00, 493.88, 783.99] },
-            { lead: 587.33, bass: 110.00, pad: [329.63, 392.00, 659.25] }, // Am7
-            { lead: 783.99, bass: 110.00, pad: [329.63, 440.00, 659.25] },
-            { lead: 698.46, bass: 87.31,  pad: [261.63, 349.23, 523.25] }, // Fmaj7
-            { lead: 659.25, bass: 87.31,  pad: [261.63, 329.63, 587.33] },
-            { lead: 587.33, bass: 98.00,  pad: [293.66, 392.00, 493.88] }, // G6 / Indie R&B turn
-            { lead: 523.25, bass: 98.00,  pad: [293.66, 392.00, 659.25] }
-        ];
-
-        function ensureAudioCtx() {
-            if (!audioCtx) {
-                const Ctx = window.AudioContext || window.webkitAudioContext;
-                if (Ctx) audioCtx = new Ctx();
-            }
-            if (audioCtx && audioCtx.state === 'suspended') {
-                audioCtx.resume().catch(() => {});
-            }
-        }
-
-        function triggerBedroomNote(freq, dur = 0.78, vol = 0.032, type = 'sine') {
-            if (!isMusicPlaying || !usingSynthFallback || !audioCtx || audioCtx.state !== 'running') return;
+        document.addEventListener('DOMContentLoaded', () => {
             try {
-                const now = audioCtx.currentTime;
-                const osc = audioCtx.createOscillator();
-                const gain = audioCtx.createGain();
-                osc.type = type;
-                osc.frequency.setValueAtTime(freq, now);
+                /* =====================================================================
+                   1. FOTO UTAMA & FALLBACK VISUAL CANTIK (TANPA TERGANTUNG JARINGAN)
+                ===================================================================== */
+                const PHOTO_FILE = '9D40428E-7DD3-4B01-A761-B34942D05996.jpg';
 
-                gain.gain.setValueAtTime(0.0001, now);
-                gain.gain.exponentialRampToValueAtTime(vol, now + 0.05);
-                gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+                function createFallbackPhotoDataUrl() {
+                    try {
+                        const c = document.createElement('canvas');
+                        c.width = 600;
+                        c.height = 800;
+                        const g = c.getContext('2d');
+                        const grad = g.createLinearGradient(0, 0, 600, 800);
+                        grad.addColorStop(0, '#FCEAEF');
+                        grad.addColorStop(0.5, '#F5D5DE');
+                        grad.addColorStop(1, '#E8B4BE');
+                        g.fillStyle = grad;
+                        g.fillRect(0, 0, 600, 800);
 
-                osc.connect(gain);
-                gain.connect(audioCtx.destination);
-                osc.start(now);
-                osc.stop(now + dur + 0.06);
-            } catch (e) {}
-        }
+                        g.strokeStyle = 'rgba(212, 175, 55, 0.55)';
+                        g.lineWidth = 8;
+                        g.strokeRect(28, 28, 544, 744);
 
-        function startLyricSync() {
-            const lyricEl = document.getElementById('lyricLineDisplay');
-            if (!lyricEl) return;
-            if (lyricTimer) clearInterval(lyricTimer);
-            lyricEl.textContent = songLyrics[lyricIdx % songLyrics.length];
-            // Ganti bait lirik setiap 8 ketukan @ 90 BPM (~5.3 detik)
-            lyricTimer = setInterval(() => {
-                if (!isMusicPlaying) return;
-                lyricIdx = (lyricIdx + 1) % songLyrics.length;
-                lyricEl.textContent = songLyrics[lyricIdx];
-            }, BPM_90_MS * 8);
-        }
+                        g.fillStyle = '#B56576';
+                        g.font = 'bold 42px Georgia, serif';
+                        g.textAlign = 'center';
+                        g.fillText('Kado Spesial', 300, 360);
 
-        function stopLyricSync() {
-            if (lyricTimer) {
-                clearInterval(lyricTimer);
-                lyricTimer = null;
-            }
-        }
+                        g.fillStyle = '#4A3B38';
+                        g.font = 'italic 30px Georgia, serif';
+                        g.fillText('Kamu Kado Paling Indah ❤️', 300, 420);
 
-        function startSynthMelody() {
-            usingSynthFallback = true;
-            document.getElementById('audioSourceLabel').textContent = '90 BPM Bedroom Pop Synth';
-            if (synthInterval) clearInterval(synthInterval);
-
-            const step = () => {
-                if (!isMusicPlaying || !usingSynthFallback) return;
-                const g = bedroomPopGroove[noteStep % bedroomPopGroove.length];
-                // Melodi utama & bass R&B hangat 90 BPM
-                triggerBedroomNote(g.lead, 0.72, 0.035, 'sine');
-                triggerBedroomNote(g.bass, 0.85, 0.026, 'triangle');
-                // Akor pad lembut dengan sedikit swing
-                g.pad.forEach((pFreq, idx) => {
-                    setTimeout(() => {
-                        triggerBedroomNote(pFreq, 0.75, 0.012, 'sine');
-                    }, idx * 95);
-                });
-                noteStep++;
-            };
-            step();
-            synthInterval = setInterval(step, BPM_90_MS);
-        }
-
-        function stopSynthMelody() {
-            usingSynthFallback = false;
-            if (synthInterval) {
-                clearInterval(synthInterval);
-                synthInterval = null;
-            }
-        }
-
-        function updateAudioButtons(playing) {
-            isMusicPlaying = playing;
-            document.getElementById('floatingPlayer').classList.remove('hidden');
-            document.getElementById('topSoundIcon').textContent = playing ? '🎵' : '🔇';
-            document.getElementById('topSoundText').textContent = playing ? 'Musik: On' : 'Musik: Off';
-            document.getElementById('miniPlayIcon').textContent = playing ? '⏸️' : '▶️';
-            if (playing) startLyricSync();
-            else stopLyricSync();
-        }
-
-        async function playBackgroundMusic() {
-            ensureAudioCtx();
-            const bgMusic = document.getElementById('bgMusic');
-            bgMusic.volume = 0.75;
-
-            if (bgMusic.networkState !== HTMLMediaElement.NETWORK_NO_SOURCE) {
-                try {
-                    await bgMusic.play();
-                    stopSynthMelody();
-                    document.getElementById('audioSourceLabel').textContent = 'Kamu Kado Paling Indah • MP3';
-                    updateAudioButtons(true);
-                    return;
-                } catch (err) {
-                    // Fallback ke aransemen 90 BPM Web Audio API bila file audio belum ada
-                }
-            }
-            startSynthMelody();
-            updateAudioButtons(true);
-        }
-
-        function pauseBackgroundMusic() {
-            const bgMusic = document.getElementById('bgMusic');
-            if (!bgMusic.paused) {
-                try { bgMusic.pause(); } catch (e) {}
-            }
-            stopSynthMelody();
-            updateAudioButtons(false);
-        }
-
-        function toggleAudio() {
-            if (isMusicPlaying) pauseBackgroundMusic();
-            else playBackgroundMusic();
-        }
-
-        function onLocalAudioChosen(event) {
-            const file = event.target.files && event.target.files[0];
-            if (!file) return;
-            const bgMusic = document.getElementById('bgMusic');
-            stopSynthMelody();
-            bgMusic.src = URL.createObjectURL(file);
-            bgMusic.load();
-            bgMusic.play().then(() => {
-                document.getElementById('audioSourceLabel').textContent = file.name;
-                updateAudioButtons(true);
-            }).catch(() => {
-                startSynthMelody();
-                updateAudioButtons(true);
-            });
-        }
-
-        function sfxChime() {
-            if (!isMusicPlaying || !usingSynthFallback) return;
-            [523.25, 659.25, 783.99, 1046.50].forEach((f, i) => {
-                setTimeout(() => triggerBedroomNote(f, 0.65, 0.035, 'sine'), i * 100);
-            });
-        }
-
-        /* =====================================================================
-           3. EFEK PARTIKEL & KONFETI HATI RINGAN
-        ===================================================================== */
-        const fxCanvas = document.getElementById('fxCanvas');
-        const fxCtx = fxCanvas.getContext('2d');
-        let particles = [];
-
-        function resizeFx() {
-            fxCanvas.width = window.innerWidth;
-            fxCanvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resizeFx);
-        resizeFx();
-
-        class HeartParticle {
-            constructor(burst = false) {
-                this.burst = burst;
-                this.x = burst ? fxCanvas.width * 0.5 : Math.random() * fxCanvas.width;
-                this.y = burst ? fxCanvas.height * 0.45 : Math.random() * fxCanvas.height;
-                this.size = 7 + Math.random() * 8;
-                this.vy = burst ? (-3.5 - Math.random() * 4.5) : (0.5 + Math.random() * 0.7);
-                this.vx = burst ? ((Math.random() - 0.5) * 7) : ((Math.random() - 0.5) * 0.5);
-                this.alpha = burst ? 1 : (0.28 + Math.random() * 0.35);
-                const palette = ['#E5989B', '#B56576', '#D4AF37', '#F2BAC2'];
-                this.color = palette[Math.floor(Math.random() * palette.length)];
-            }
-            update() {
-                if (this.burst) this.vy += 0.13;
-                this.x += this.vx;
-                this.y += this.vy;
-                if (this.burst) this.alpha -= 0.012;
-                else if (this.y > fxCanvas.height + 20) {
-                    this.y = -15;
-                    this.x = Math.random() * fxCanvas.width;
-                }
-            }
-            draw() {
-                if (this.alpha <= 0) return;
-                fxCtx.save();
-                fxCtx.translate(this.x, this.y);
-                fxCtx.globalAlpha = this.alpha;
-                fxCtx.fillStyle = this.color;
-                const s = this.size * 0.55;
-                fxCtx.beginPath();
-                fxCtx.moveTo(0, s * 0.3);
-                fxCtx.bezierCurveTo(-s, -s * 0.6, -s * 1.8, s * 0.5, 0, s * 1.6);
-                fxCtx.bezierCurveTo(s * 1.8, s * 0.5, s, -s * 0.6, 0, s * 0.3);
-                fxCtx.fill();
-                fxCtx.restore();
-            }
-        }
-
-        for (let i = 0; i < 18; i++) particles.push(new HeartParticle(false));
-
-        function burstHearts(count = 40) {
-            for (let i = 0; i < count; i++) particles.push(new HeartParticle(true));
-        }
-
-        function loopFx() {
-            fxCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
-            particles = particles.filter(p => !p.burst || p.alpha > 0);
-            particles.forEach(p => { p.update(); p.draw(); });
-            requestAnimationFrame(loopFx);
-        }
-
-        /* =====================================================================
-           4. NAVIGASI LAYAR & PEMBUKA AMPLOP
-        ===================================================================== */
-        function showScreen(hideId, showId, badge) {
-            document.getElementById(hideId).classList.add('hidden');
-            const nextEl = document.getElementById(showId);
-            nextEl.classList.remove('hidden');
-            nextEl.classList.remove('screen-enter');
-            void nextEl.offsetWidth;
-            nextEl.classList.add('screen-enter');
-            document.getElementById('stageBadge').textContent = badge;
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function openGiftEnvelope() {
-            playBackgroundMusic();
-            showScreen('screenWelcome', 'screenPuzzle', 'Tahap 1/2: Puzzle');
-            initPuzzle();
-        }
-
-        /* =====================================================================
-           5. TAHAP 1: SLIDING PUZZLE 3x3 (ALGORITMA SOLVABLE)
-        ===================================================================== */
-        let tiles = [0, 1, 2, 3, 4, 5, 6, 7, 8];
-        let moves = 0;
-        let puzzleSolved = false;
-        let peeking = false;
-
-        function neighborsOf(idx) {
-            const r = Math.floor(idx / 3), c = idx % 3, list = [];
-            if (r > 0) list.push(idx - 3);
-            if (r < 2) list.push(idx + 3);
-            if (c > 0) list.push(idx - 1);
-            if (c < 2) list.push(idx + 1);
-            return list;
-        }
-
-        function initPuzzle() {
-            tiles = [0, 1, 2, 3, 4, 5, 6, 7, 8];
-            moves = 0;
-            puzzleSolved = false;
-            document.getElementById('moveCount').textContent = '0';
-            document.getElementById('puzzleNextWrap').classList.add('hidden');
-
-            // Acak dengan 24 langkah valid dari keadaan selesai (dijamin selalu bisa diselesaikan)
-            let emptyIdx = 8, prevIdx = -1;
-            for (let i = 0; i < 24; i++) {
-                const opts = neighborsOf(emptyIdx).filter(n => n !== prevIdx);
-                const pick = opts[Math.floor(Math.random() * opts.length)];
-                [tiles[emptyIdx], tiles[pick]] = [tiles[pick], tiles[emptyIdx]];
-                prevIdx = emptyIdx;
-                emptyIdx = pick;
-            }
-            renderPuzzle();
-        }
-
-        function renderPuzzle() {
-            const grid = document.getElementById('puzzleGrid');
-            grid.innerHTML = '';
-            tiles.forEach((val, pos) => {
-                const div = document.createElement('div');
-                div.className = 'puzzle-tile';
-                if (val === 8 && !puzzleSolved) {
-                    div.classList.add('empty');
-                } else {
-                    const origR = Math.floor(val / 3), origC = val % 3;
-                    div.style.backgroundImage = `url('${activePhotoUrl}')`;
-                    div.style.backgroundSize = '300% 300%';
-                    div.style.backgroundPosition = `${origC * 50}% ${origR * 50}%`;
-                    if (puzzleSolved) div.classList.add('solved');
-                }
-                div.onclick = () => onTileTap(pos);
-                grid.appendChild(div);
-            });
-        }
-
-        function onTileTap(pos) {
-            if (puzzleSolved) return;
-            const emptyPos = tiles.indexOf(8);
-            if (neighborsOf(emptyPos).includes(pos)) {
-                [tiles[emptyPos], tiles[pos]] = [tiles[pos], tiles[emptyPos]];
-                moves++;
-                document.getElementById('moveCount').textContent = moves;
-                renderPuzzle();
-                checkPuzzleComplete();
-            }
-        }
-
-        function checkPuzzleComplete() {
-            if (tiles.every((v, i) => v === i)) {
-                puzzleSolved = true;
-                renderPuzzle();
-                sfxChime();
-                burstHearts(35);
-                document.getElementById('puzzleStatus').textContent = 'Sempurna! Utuh kembali 💖';
-                document.getElementById('puzzleNextWrap').classList.remove('hidden');
-            }
-        }
-
-        function togglePeek() {
-            peeking = !peeking;
-            document.getElementById('peekOverlay').classList.toggle('hidden', !peeking);
-            document.getElementById('peekLabel').textContent = peeking ? 'Tutup Foto' : 'Intip Foto';
-        }
-
-        function autoSolvePuzzle() {
-            if (puzzleSolved) return;
-            if (peeking) togglePeek();
-            tiles = [0, 1, 2, 3, 4, 5, 6, 7, 8];
-            checkPuzzleComplete();
-        }
-
-        function startStage2() {
-            showScreen('screenPuzzle', 'screenHearts', 'Tahap 2/2: Tangkap Hati');
-            initHeartGame();
-        }
-
-        /* =====================================================================
-           6. TAHAP 2: TANGKAP 8 HATI KENANGAN
-        ===================================================================== */
-        const reasonsList = [
-            "1. Senyummu selalu bikin hariku terasa lebih hangat ✨",
-            "2. Perhatian kecilmu yang tulus setiap hari 💕",
-            "3. Kamu selalu jadi tempat paling nyaman untukku pulang 🏡",
-            "4. Sabar dan lembutnya caramu mendengarkan ceritaku 🌸",
-            "5. Tawa lucumu yang selalu berhasil menghapus rasa lelah 🥰",
-            "6. Tatapan matamu yang bikin aku jatuh cinta lagi dan lagi 😍",
-            "7. Dukunganmu yang selalu menguatkan setiap langkahku 🌟",
-            "8. Karena kamu adalah kado terindah di hidupku! ❤️"
-        ];
-
-        let hCanvas, hCtx, fallingList = [], popups = [], caughtTotal = 0, heartLoopId = null, heartSpawner = null, stage2Done = false;
-
-        function initHeartGame() {
-            hCanvas = document.getElementById('heartCanvas');
-            hCtx = hCanvas.getContext('2d');
-            const box = document.getElementById('heartBox');
-
-            const resizeHeartCanvas = () => {
-                hCanvas.width = box.clientWidth;
-                hCanvas.height = box.clientHeight;
-            };
-            resizeHeartCanvas();
-            window.addEventListener('resize', resizeHeartCanvas);
-
-            fallingList = [];
-            popups = [];
-            caughtTotal = 0;
-            stage2Done = false;
-            updateMeter();
-
-            const tapAt = (clientX, clientY) => {
-                if (stage2Done) return;
-                const rect = hCanvas.getBoundingClientRect();
-                const x = clientX - rect.left, y = clientY - rect.top;
-                for (let i = fallingList.length - 1; i >= 0; i--) {
-                    const item = fallingList[i];
-                    if (Math.hypot(x - item.x, y - item.y) <= item.r + 22) {
-                        fallingList.splice(i, 1);
-                        onHeartCaught(item.x, item.y);
-                        break;
+                        g.fillStyle = '#7D6864';
+                        g.font = '20px sans-serif';
+                        g.fillText('Ruang Temaram • Selalu di Hatiku', 300, 475);
+                        return c.toDataURL('image/png');
+                    } catch (e) {
+                        return '';
                     }
                 }
-            };
 
-            hCanvas.onmousedown = (e) => tapAt(e.clientX, e.clientY);
-            hCanvas.ontouchstart = (e) => {
-                e.preventDefault();
-                for (let i = 0; i < e.touches.length; i++) {
-                    tapAt(e.touches[i].clientX, e.touches[i].clientY);
+                const FALLBACK_PHOTO_URL = createFallbackPhotoDataUrl();
+                let activePhotoUrl = PHOTO_FILE;
+
+                function applySafeImage(imgEl) {
+                    if (!imgEl) return;
+                    imgEl.addEventListener('error', () => {
+                        if (imgEl.dataset.fallbackApplied === '1') return;
+                        imgEl.dataset.fallbackApplied = '1';
+                        activePhotoUrl = FALLBACK_PHOTO_URL;
+                        if (FALLBACK_PHOTO_URL) imgEl.src = FALLBACK_PHOTO_URL;
+                        if (typeof renderPuzzle === 'function') renderPuzzle();
+                    }, { once: true });
                 }
-            };
 
-            spawnHeart();
-            setTimeout(spawnHeart, 350);
-            if (heartSpawner) clearInterval(heartSpawner);
-            heartSpawner = setInterval(() => {
-                if (!stage2Done && fallingList.length < 6) spawnHeart();
-            }, 720);
+                const peekImg = document.getElementById('peekImg');
+                const finalPolaroidImg = document.getElementById('finalPolaroidImg');
+                applySafeImage(peekImg);
+                applySafeImage(finalPolaroidImg);
 
-            if (heartLoopId) cancelAnimationFrame(heartLoopId);
-            loopHearts();
-        }
+                const probeImg = new Image();
+                probeImg.onload = () => {
+                    activePhotoUrl = PHOTO_FILE;
+                    if (typeof renderPuzzle === 'function') renderPuzzle();
+                };
+                probeImg.onerror = () => {
+                    activePhotoUrl = FALLBACK_PHOTO_URL;
+                    if (peekImg && FALLBACK_PHOTO_URL) peekImg.src = FALLBACK_PHOTO_URL;
+                    if (finalPolaroidImg && FALLBACK_PHOTO_URL) finalPolaroidImg.src = FALLBACK_PHOTO_URL;
+                    if (typeof renderPuzzle === 'function') renderPuzzle();
+                };
+                probeImg.src = PHOTO_FILE;
 
-        function spawnHeart() {
-            if (!hCanvas) return;
-            const colors = ['#D9536F', '#B56576', '#E5989B', '#D4AF37'];
-            fallingList.push({
-                x: 34 + Math.random() * Math.max(40, hCanvas.width - 68),
-                y: -22,
-                r: 22,
-                vy: 1.55 + Math.random() * 0.95,
-                phase: Math.random() * Math.PI * 2,
-                color: colors[Math.floor(Math.random() * colors.length)]
-            });
-        }
+                /* =====================================================================
+                   2. PEMUTAR MUSIK "KAMU KADO PALING INDAH" (RUANG TEMARAM • 90 BPM)
+                ===================================================================== */
+                let audioCtx = null;
+                let isMusicPlaying = false;
+                let usingSynthFallback = false;
+                let synthInterval = null;
+                let lyricTimer = null;
+                let noteStep = 0;
+                let lyricIdx = 0;
 
-        function onHeartCaught(x, y) {
-            if (caughtTotal >= 8) return;
-            const msg = reasonsList[caughtTotal];
-            caughtTotal++;
-            updateMeter();
+                const songLyrics = [
+                    '"Lampu kamar temaram redup sendu..."',
+                    '"Bayang manismu selalu membuatku tenang..."',
+                    '"Dari semua kado di dunia, kamu yang paling indah..."',
+                    '"Di ruang temaram ini, hatiku selalu pulang padamu."'
+                ];
 
-            const disp = document.getElementById('reasonDisplay');
-            disp.textContent = msg;
-            disp.classList.remove('italic');
+                // 90 BPM = 667 ms per ketukan (Bedroom Pop / Indie R&B hangat)
+                const BPM_90_MS = Math.round(60000 / 90);
+                const bedroomPopGroove = [
+                    { lead: 523.25, bass: 130.81, pad: [392.00, 493.88, 659.25] },
+                    { lead: 659.25, bass: 130.81, pad: [392.00, 493.88, 783.99] },
+                    { lead: 587.33, bass: 110.00, pad: [329.63, 392.00, 659.25] },
+                    { lead: 783.99, bass: 110.00, pad: [329.63, 440.00, 659.25] },
+                    { lead: 698.46, bass: 87.31,  pad: [261.63, 349.23, 523.25] },
+                    { lead: 659.25, bass: 87.31,  pad: [261.63, 329.63, 587.33] },
+                    { lead: 587.33, bass: 98.00,  pad: [293.66, 392.00, 493.88] },
+                    { lead: 523.25, bass: 98.00,  pad: [293.66, 392.00, 659.25] }
+                ];
 
-            popups.push({ x, y, text: `+12.5% ❤️`, alpha: 1 });
-
-            if (caughtTotal >= 8) {
-                stage2Done = true;
-                clearInterval(heartSpawner);
-                sfxChime();
-                burstHearts(55);
-                disp.innerHTML = '🎉 <strong>100% Terkumpul!</strong> Membuka kejutan utamamu...';
-                setTimeout(() => {
-                    showScreen('screenHearts', 'screenFinal', 'Kejutan Spesial ❤️');
-                    renderFinalScreen();
-                }, 1150);
-            }
-        }
-
-        function updateMeter() {
-            const pct = Math.round((caughtTotal / 8) * 100);
-            document.getElementById('loveMeterText').textContent = `${pct}% (${caughtTotal}/8)`;
-            document.getElementById('loveMeterBar').style.width = `${pct}%`;
-        }
-
-        function loopHearts() {
-            hCtx.clearRect(0, 0, hCanvas.width, hCanvas.height);
-
-            for (let i = fallingList.length - 1; i >= 0; i--) {
-                const h = fallingList[i];
-                h.y += h.vy;
-                const drawX = h.x + Math.sin(h.y * 0.025 + h.phase) * 12;
-
-                hCtx.save();
-                hCtx.translate(drawX, h.y);
-                hCtx.shadowColor = h.color;
-                hCtx.shadowBlur = 12;
-                hCtx.fillStyle = h.color;
-                const s = h.r * 0.62;
-                hCtx.beginPath();
-                hCtx.moveTo(0, s * 0.35);
-                hCtx.bezierCurveTo(-s, -s * 0.6, -s * 1.85, s * 0.55, 0, s * 1.65);
-                hCtx.bezierCurveTo(s * 1.85, s * 0.55, s, -s * 0.6, 0, s * 0.35);
-                hCtx.fill();
-                hCtx.restore();
-
-                if (h.y > hCanvas.height + 30) fallingList.splice(i, 1);
-            }
-
-            for (let i = popups.length - 1; i >= 0; i--) {
-                const p = popups[i];
-                p.y -= 1.5;
-                p.alpha -= 0.025;
-                hCtx.save();
-                hCtx.globalAlpha = Math.max(0, p.alpha);
-                hCtx.font = 'bold 14px "Plus Jakarta Sans", sans-serif';
-                hCtx.fillStyle = '#B56576';
-                hCtx.textAlign = 'center';
-                hCtx.fillText(p.text, p.x, p.y);
-                hCtx.restore();
-                if (p.alpha <= 0) popups.splice(i, 1);
-            }
-
-            if (!stage2Done) heartLoopId = requestAnimationFrame(loopHearts);
-        }
-
-        /* =====================================================================
-           7. KEJUTAN UTAMA: SURAT TYPEWRITER, 3 KUPON, SIMPAN & WHATSAPP
-        ===================================================================== */
-        const loveLetterBody = `Hai sayang,\n\nTerima kasih sudah hadir dan membuat hari-hariku terasa jauh lebih hangat dan bermakna. Setiap kali melihat senyummu, aku selalu diingatkan betapa beruntungnya aku memilikimu.\n\nSemoga kado kecil ini bisa membuatmu tersenyum hari ini. Aku sayang kamu, selalu dan selamanya.`;
-
-        const vouchers = [
-            { id: 'c1', icon: '🫂', title: 'Kupon Pelukan Hangat', desc: 'Berlaku kapan saja saat kamu butuh ketenangan (unlimited).', claimed: false },
-            { id: 'c2', icon: '🍽️', title: 'Kupon Makan Malam Spesial', desc: 'Bebas pilih menu dan tempat makan favoritmu.', claimed: false },
-            { id: 'c3', icon: '🧋', title: 'Kupon Traktir Jajanan Manis', desc: 'Kopi, boba, atau dessert kesukaanmu langsung meluncur!', claimed: false }
-        ];
-
-        function renderFinalScreen() {
-            renderVouchers();
-            const el = document.getElementById('letterText');
-            const sign = document.getElementById('letterSign');
-            el.textContent = '';
-            sign.classList.add('hidden');
-            let idx = 0;
-            const timer = setInterval(() => {
-                if (idx < loveLetterBody.length) {
-                    el.textContent += loveLetterBody.charAt(idx++);
-                } else {
-                    clearInterval(timer);
-                    sign.classList.remove('hidden');
-                    sign.classList.add('screen-enter');
+                function ensureAudioCtx() {
+                    try {
+                        if (!audioCtx) {
+                            const Ctx = window.AudioContext || window.webkitAudioContext;
+                            if (Ctx) audioCtx = new Ctx();
+                        }
+                        if (audioCtx && audioCtx.state === 'suspended') {
+                            audioCtx.resume().catch(() => {});
+                        }
+                    } catch (e) {}
                 }
-            }, 26);
-        }
 
-        function renderVouchers() {
-            const list = document.getElementById('voucherList');
-            list.innerHTML = '';
-            vouchers.forEach(v => {
-                const item = document.createElement('div');
-                item.className = `voucher rounded-2xl p-4 cursor-pointer flex items-center justify-between gap-3 ${v.claimed ? 'claimed' : 'hover:-translate-y-0.5'}`;
-                item.innerHTML = `
-                    <div class="flex items-start gap-3">
-                        <span class="text-2xl mt-0.5">${v.icon}</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-[#4A3B38]">${v.title}</h4>
-                            <p class="text-xs text-[#7D6864] mt-0.5">${v.desc}</p>
-                        </div>
-                    </div>
-                    <span class="shrink-0 text-[11px] font-bold px-3 py-1 rounded-full ${v.claimed ? 'bg-[#D4AF37] text-white' : 'bg-[#FCE8EC] text-[#B56576]'}">
-                        ${v.claimed ? '✓ Diklaim' : 'Klaim'}
-                    </span>
-                `;
-                item.onclick = () => claimCoupon(v.id);
-                list.appendChild(item);
-            });
-        }
+                function triggerBedroomNote(freq, dur = 0.75, vol = 0.032, type = 'sine') {
+                    if (!isMusicPlaying || !usingSynthFallback || !audioCtx || audioCtx.state !== 'running') return;
+                    try {
+                        const now = audioCtx.currentTime;
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = type;
+                        osc.frequency.setValueAtTime(freq, now);
 
-        function claimCoupon(id) {
-            const v = vouchers.find(x => x.id === id);
-            if (!v) return;
-            if (!v.claimed) {
-                v.claimed = true;
-                sfxChime();
-                burstHearts(30);
-                renderVouchers();
-                openToastModal(v.icon, 'Kupon Diklaim!', `Yeay! "${v.title}" berhasil diklaim. Tunjukkan layar ini ke aku untuk langsung ditukarkan ya ❤️`);
-            } else {
-                openToastModal('🎟️', v.title, 'Kupon ini sudah kamu klaim dan siap digunakan kapan saja sayang!');
-            }
-        }
+                        gain.gain.setValueAtTime(0.0001, now);
+                        gain.gain.exponentialRampToValueAtTime(vol, now + 0.05);
+                        gain.gain.exponentialRampToValueAtTime(0.0001, now + dur);
 
-        function saveMemoryCard() {
-            const canvas = document.getElementById('exportCanvas');
-            const ctx = canvas.getContext('2d');
-            const W = 680, H = 900;
-            canvas.width = W;
-            canvas.height = H;
-
-            ctx.fillStyle = '#FFFDFB';
-            ctx.fillRect(0, 0, W, H);
-            ctx.strokeStyle = '#D4AF37';
-            ctx.lineWidth = 4;
-            ctx.strokeRect(20, 20, W - 40, H - 40);
-
-            const img = new Image();
-            img.src = activePhotoUrl;
-            img.onload = () => {
-                const ix = 50, iy = 55, iw = W - 100, ih = 670;
-                const scale = Math.max(iw / img.width, ih / img.height);
-                const sw = iw / scale, sh = ih / scale;
-                const sx = (img.width - sw) / 2, sy = (img.height - sh) / 2;
-                ctx.drawImage(img, sx, sy, sw, sh, ix, iy, iw, ih);
-
-                ctx.fillStyle = '#4A3B38';
-                ctx.font = 'italic bold 34px Georgia, serif';
-                ctx.textAlign = 'center';
-                ctx.fillText('My Favorite Person ❤️', W / 2, 795);
-
-                ctx.fillStyle = '#B56576';
-                ctx.font = '600 18px sans-serif';
-                ctx.fillText('Kado Kasih Sayang Spesial • Selalu & Selamanya', W / 2, 838);
-
-                try {
-                    const link = document.createElement('a');
-                    link.download = 'Kartu_Kenangan_Spesial.png';
-                    link.href = canvas.toDataURL('image/png');
-                    link.click();
-                    openToastModal('📸', 'Kartu Tersimpan!', 'Kartu kenangan Polaroid sudah diunduh ke perangkatmu 💕');
-                } catch (e) {
-                    openToastModal('📸', 'Kartu Siap!', 'Silakan screenshot layar Polaroid cantik di atas untuk menyimpannya ya ❤️');
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start(now);
+                        osc.stop(now + dur + 0.06);
+                    } catch (e) {}
                 }
-            };
-        }
 
-        function sendWhatsApp() {
-            const claimed = vouchers.filter(v => v.claimed).map(v => v.title);
-            const text = claimed.length
-                ? `Makasih kado spesialnya sayang! ❤️ Aku mau pakai kupon: ${claimed.join(', ')} ya! 🥰`
-                : `Makasih banyak kado spesialnya sayang! Gamenya lucu banget, aku suka ❤️🥰`;
-            window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
-        }
+                function startLyricSync() {
+                    const lyricEl = document.getElementById('lyricLineDisplay');
+                    if (!lyricEl) return;
+                    if (lyricTimer) clearInterval(lyricTimer);
+                    lyricEl.textContent = songLyrics[lyricIdx % songLyrics.length];
+                    lyricTimer = setInterval(() => {
+                        if (!isMusicPlaying) return;
+                        lyricIdx = (lyricIdx + 1) % songLyrics.length;
+                        lyricEl.textContent = songLyrics[lyricIdx];
+                    }, BPM_90_MS * 8);
+                }
 
-        function openToastModal(emoji, heading, message) {
-            document.getElementById('modalEmoji').textContent = emoji;
-            document.getElementById('modalHeading').textContent = heading;
-            document.getElementById('modalMessage').textContent = message;
-            document.getElementById('toastModal').classList.remove('hidden');
-        }
+                function stopLyricSync() {
+                    if (lyricTimer) {
+                        clearInterval(lyricTimer);
+                        lyricTimer = null;
+                    }
+                }
 
-        function closeToastModal() {
-            document.getElementById('toastModal').classList.add('hidden');
-        }
+                function startSynthMelody() {
+                    usingSynthFallback = true;
+                    const srcLabel = document.getElementById('audioSourceLabel');
+                    if (srcLabel) srcLabel.textContent = '90 BPM Bedroom Pop Synth';
+                    if (synthInterval) clearInterval(synthInterval);
 
-        window.onload = () => loopFx();
+                    const step = () => {
+                        if (!isMusicPlaying || !usingSynthFallback) return;
+                        const g = bedroomPopGroove[noteStep % bedroomPopGroove.length];
+                        triggerBedroomNote(g.lead, 0.72, 0.034, 'sine');
+                        triggerBedroomNote(g.bass, 0.85, 0.025, 'triangle');
+                        g.pad.forEach((pFreq, idx) => {
+                            setTimeout(() => {
+                                triggerBedroomNote(pFreq, 0.72, 0.012, 'sine');
+                            }, idx * 90);
+                        });
+                        noteStep++;
+                    };
+                    step();
+                    synthInterval = setInterval(step, BPM_90_MS);
+                }
+
+                function stopSynthMelody() {
+                    usingSynthFallback = false;
+                    if (synthInterval) {
+                        clearInterval(synthInterval);
+                        synthInterval = null;
+                    }
+                }
+
+                function updateAudioButtons(playing) {
+                    isMusicPlaying = playing;
+                    document.getElementById('floatingPlayer').classList.remove('hidden');
+                    document.getElementById('topSoundIcon').textContent = playing ? '🎵' : '🔇';
+                    document.getElementById('topSoundText').textContent = playing ? 'Musik: On' : 'Musik: Off';
+                    document.getElementById('miniPlayIcon').textContent = playing ? '⏸️' : '▶️';
+                    if (playing) startLyricSync();
+                    else stopLyricSync();
+                }
+
+                async function playBackgroundMusic() {
+                    ensureAudioCtx();
+                    const bgMusic = document.getElementById('bgMusic');
+                    if (bgMusic) {
+                        bgMusic.volume = 0.75;
+                        if (bgMusic.networkState !== HTMLMediaElement.NETWORK_NO_SOURCE) {
+                            try {
+                                await bgMusic.play();
+                                stopSynthMelody();
+                                document.getElementById('audioSourceLabel').textContent = 'File Audio Aktif';
+                                updateAudioButtons(true);
+                                return;
+                            } catch (err) {
+                                // Lanjut ke melodi cadangan 90 BPM
+                            }
+                        }
+                    }
+                    startSynthMelody();
+                    updateAudioButtons(true);
+                }
+
+                function pauseBackgroundMusic() {
+                    const bgMusic = document.getElementById('bgMusic');
+                    if (bgMusic && !bgMusic.paused) {
+                        try { bgMusic.pause(); } catch (e) {}
+                    }
+                    stopSynthMelody();
+                    updateAudioButtons(false);
+                }
+
+                function toggleAudio() {
+                    if (isMusicPlaying) pauseBackgroundMusic();
+                    else playBackgroundMusic();
+                }
+
+                function sfxChime() {
+                    if (!isMusicPlaying || !usingSynthFallback) return;
+                    [523.25, 659.25, 783.99, 1046.50].forEach((f, i) => {
+                        setTimeout(() => triggerBedroomNote(f, 0.65, 0.035, 'sine'), i * 100);
+                    });
+                }
+
+                document.getElementById('topSoundBtn').addEventListener('click', toggleAudio);
+                document.getElementById('miniPlayBtn').addEventListener('click', toggleAudio);
+                document.getElementById('pickAudioBtn').addEventListener('click', () => {
+                    document.getElementById('audioFilePicker').click();
+                });
+                document.getElementById('audioFilePicker').addEventListener('change', (event) => {
+                    const file = event.target.files && event.target.files[0];
+                    if (!file) return;
+                    const bgMusic = document.getElementById('bgMusic');
+                    stopSynthMelody();
+                    bgMusic.src = URL.createObjectURL(file);
+                    bgMusic.load();
+                    bgMusic.play().then(() => {
+                        document.getElementById('audioSourceLabel').textContent = file.name;
+                        updateAudioButtons(true);
+                    }).catch(() => {
+                        startSynthMelody();
+                        updateAudioButtons(true);
+                    });
+                });
+
+                /* =====================================================================
+                   3. EFEK PARTIKEL & KONFETI HATI RINGAN
+                ===================================================================== */
+                const fxCanvas = document.getElementById('fxCanvas');
+                const fxCtx = fxCanvas ? fxCanvas.getContext('2d') : null;
+                let particles = [];
+
+                function resizeFx() {
+                    if (!fxCanvas) return;
+                    fxCanvas.width = window.innerWidth;
+                    fxCanvas.height = window.innerHeight;
+                }
+                window.addEventListener('resize', resizeFx);
+                resizeFx();
+
+                class HeartParticle {
+                    constructor(burst = false) {
+                        this.burst = burst;
+                        this.x = burst ? (fxCanvas ? fxCanvas.width * 0.5 : 200) : Math.random() * (fxCanvas ? fxCanvas.width : 400);
+                        this.y = burst ? (fxCanvas ? fxCanvas.height * 0.45 : 250) : Math.random() * (fxCanvas ? fxCanvas.height : 600);
+                        this.size = 7 + Math.random() * 8;
+                        this.vy = burst ? (-3.5 - Math.random() * 4.5) : (0.5 + Math.random() * 0.7);
+                        this.vx = burst ? ((Math.random() - 0.5) * 7) : ((Math.random() - 0.5) * 0.5);
+                        this.alpha = burst ? 1 : (0.28 + Math.random() * 0.35);
+                        const palette = ['#E5989B', '#B56576', '#D4AF37', '#F2BAC2'];
+                        this.color = palette[Math.floor(Math.random() * palette.length)];
+                    }
+                    update() {
+                        if (this.burst) this.vy += 0.13;
+                        this.x += this.vx;
+                        this.y += this.vy;
+                        if (this.burst) {
+                            this.alpha -= 0.012;
+                        } else if (fxCanvas && this.y > fxCanvas.height + 20) {
+                            this.y = -15;
+                            this.x = Math.random() * fxCanvas.width;
+                        }
+                    }
+                    draw() {
+                        if (!fxCtx || this.alpha <= 0) return;
+                        fxCtx.save();
+                        fxCtx.translate(this.x, this.y);
+                        fxCtx.globalAlpha = this.alpha;
+                        fxCtx.fillStyle = this.color;
+                        const s = this.size * 0.55;
+                        fxCtx.beginPath();
+                        fxCtx.moveTo(0, s * 0.3);
+                        fxCtx.bezierCurveTo(-s, -s * 0.6, -s * 1.8, s * 0.5, 0, s * 1.6);
+                        fxCtx.bezierCurveTo(s * 1.8, s * 0.5, s, -s * 0.6, 0, s * 0.3);
+                        fxCtx.fill();
+                        fxCtx.restore();
+                    }
+                }
+
+                for (let i = 0; i < 18; i++) particles.push(new HeartParticle(false));
+
+                function burstHearts(count = 40) {
+                    for (let i = 0; i < count; i++) particles.push(new HeartParticle(true));
+                }
+
+                function loopFx() {
+                    if (fxCtx && fxCanvas) {
+                        fxCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+                        particles = particles.filter(p => !p.burst || p.alpha > 0);
+                        particles.forEach(p => { p.update(); p.draw(); });
+                    }
+                    requestAnimationFrame(loopFx);
+                }
+                loopFx();
+
+                /* =====================================================================
+                   4. NAVIGASI LAYAR & PEMBUKA AMPLOP
+                ===================================================================== */
+                function showScreen(hideId, showId, badge) {
+                    document.getElementById(hideId).classList.add('hidden');
+                    const nextEl = document.getElementById(showId);
+                    nextEl.classList.remove('hidden');
+                    nextEl.classList.remove('screen-enter');
+                    void nextEl.offsetWidth;
+                    nextEl.classList.add('screen-enter');
+                    document.getElementById('stageBadge').textContent = badge;
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                }
+
+                document.getElementById('openGiftBtn').addEventListener('click', () => {
+                    playBackgroundMusic();
+                    showScreen('screenWelcome', 'screenPuzzle', 'Tahap 1/2: Puzzle');
+                    initPuzzle();
+                });
+
+                /* =====================================================================
+                   5. TAHAP 1: SLIDING PUZZLE 3x3
+                ===================================================================== */
+                let tiles = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+                let moves = 0;
+                let puzzleSolved = false;
+                let peeking = false;
+
+                function neighborsOf(idx) {
+                    const r = Math.floor(idx / 3), c = idx % 3, list = [];
+                    if (r > 0) list.push(idx - 3);
+                    if (r < 2) list.push(idx + 3);
+                    if (c > 0) list.push(idx - 1);
+                    if (c < 2) list.push(idx + 1);
+                    return list;
+                }
+
+                function initPuzzle() {
+                    tiles = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+                    moves = 0;
+                    puzzleSolved = false;
+                    document.getElementById('moveCount').textContent = '0';
+                    document.getElementById('puzzleNextWrap').classList.add('hidden');
+                    document.getElementById('puzzleStatus').textContent = 'Semangat sayang ✨';
+
+                    let emptyIdx = 8, prevIdx = -1;
+                    for (let i = 0; i < 24; i++) {
+                        const opts = neighborsOf(emptyIdx).filter(n => n !== prevIdx);
+                        const pick = opts[Math.floor(Math.random() * opts.length)];
+                        [tiles[emptyIdx], tiles[pick]] = [tiles[pick], tiles[emptyIdx]];
+                        prevIdx = emptyIdx;
+                        emptyIdx = pick;
+                    }
+                    renderPuzzle();
+                }
+
+                function renderPuzzle() {
+                    const grid = document.getElementById('puzzleGrid');
+                    if (!grid) return;
+                    grid.innerHTML = '';
+                    const bgUrl = activePhotoUrl || FALLBACK_PHOTO_URL;
+                    tiles.forEach((val, pos) => {
+                        const div = document.createElement('div');
+                        div.className = 'puzzle-tile';
+                        if (val === 8 && !puzzleSolved) {
+                            div.classList.add('empty');
+                        } else {
+                            const origR = Math.floor(val / 3), origC = val % 3;
+                            if (bgUrl) {
+                                div.style.backgroundImage = `url("${bgUrl}")`;
+                                div.style.backgroundSize = '300% 300%';
+                                div.style.backgroundPosition = `${origC * 50}% ${origR * 50}%`;
+                            } else {
+                                div.style.background = '#FCE8EC';
+                            }
+                            if (puzzleSolved) div.classList.add('solved');
+                        }
+                        div.addEventListener('click', () => onTileTap(pos));
+                        grid.appendChild(div);
+                    });
+                }
+
+                function onTileTap(pos) {
+                    if (puzzleSolved) return;
+                    const emptyPos = tiles.indexOf(8);
+                    if (neighborsOf(emptyPos).includes(pos)) {
+                        [tiles[emptyPos], tiles[pos]] = [tiles[pos], tiles[emptyPos]];
+                        moves++;
+                        document.getElementById('moveCount').textContent = moves;
+                        renderPuzzle();
+                        checkPuzzleComplete();
+                    }
+                }
+
+                function checkPuzzleComplete() {
+                    if (tiles.every((v, i) => v === i)) {
+                        puzzleSolved = true;
+                        renderPuzzle();
+                        sfxChime();
+                        burstHearts(35);
+                        document.getElementById('puzzleStatus').textContent = 'Sempurna! Utuh kembali 💖';
+                        document.getElementById('puzzleNextWrap').classList.remove('hidden');
+                    }
+                }
+
+                document.getElementById('peekBtn').addEventListener('click', () => {
+                    peeking = !peeking;
+                    document.getElementById('peekOverlay').classList.toggle('hidden', !peeking);
+                    document.getElementById('peekLabel').textContent = peeking ? 'Tutup Foto' : 'Intip Foto';
+                });
+
+                document.getElementById('autoSolveBtn').addEventListener('click', () => {
+                    if (puzzleSolved) return;
+                    if (peeking) {
+                        peeking = false;
+                        document.getElementById('peekOverlay').classList.add('hidden');
+                        document.getElementById('peekLabel').textContent = 'Intip Foto';
+                    }
+                    tiles = [0, 1, 2, 3, 4, 5, 6, 7, 8];
+                    checkPuzzleComplete();
+                });
+
+                document.getElementById('toStage2Btn').addEventListener('click', () => {
+                    showScreen('screenPuzzle', 'screenHearts', 'Tahap 2/2: Tangkap 10 Hati');
+                    initHeartGame();
+                });
+
+                /* =====================================================================
+                   6. TAHAP 2: TANGKAP 10 HATI KENANGAN
+                ===================================================================== */
+                const reasonsList = [
+                    "1. Senyummu selalu bikin hariku terasa lebih hangat ✨",
+                    "2. Perhatian kecilmu yang tulus setiap hari 💕",
+                    "3. Kamu selalu jadi tempat paling nyaman untukku pulang 🏡",
+                    "4. Sabar dan lembutnya caramu mendengarkan ceritaku 🌸",
+                    "5. Tawa lucumu yang selalu berhasil menghapus rasa lelah 🥰",
+                    "6. Tatapan matamu yang bikin aku jatuh cinta lagi dan lagi 😍",
+                    "7. Dukunganmu yang selalu menguatkan setiap langkahku 🌟",
+                    "8. Caramu memahami perasaanku bahkan tanpa kata 🌸",
+                    "9. Setiap detik bersamamu terasa seperti rumah 🏡",
+                    "10. Karena kamu adalah kado paling indah di hidupku! ❤️"
+                ];
+
+                let hCanvas, hCtx, fallingList = [], popups = [], caughtTotal = 0, heartLoopId = null, heartSpawner = null, stage2Done = false;
+
+                function initHeartGame() {
+                    hCanvas = document.getElementById('heartCanvas');
+                    hCtx = hCanvas.getContext('2d');
+                    const box = document.getElementById('heartBox');
+
+                    const resizeHeartCanvas = () => {
+                        hCanvas.width = box.clientWidth || 320;
+                        hCanvas.height = box.clientHeight || 320;
+                    };
+                    resizeHeartCanvas();
+                    window.addEventListener('resize', resizeHeartCanvas);
+
+                    fallingList = [];
+                    popups = [];
+                    caughtTotal = 0;
+                    stage2Done = false;
+                    updateMeter();
+
+                    const tapAt = (clientX, clientY) => {
+                        if (stage2Done) return;
+                        const rect = hCanvas.getBoundingClientRect();
+                        const x = clientX - rect.left, y = clientY - rect.top;
+                        for (let i = fallingList.length - 1; i >= 0; i--) {
+                            const item = fallingList[i];
+                            if (Math.hypot(x - item.x, y - item.y) <= item.r + 22) {
+                                fallingList.splice(i, 1);
+                                onHeartCaught(item.x, item.y);
+                                break;
+                            }
+                        }
+                    };
+
+                    hCanvas.onmousedown = (e) => tapAt(e.clientX, e.clientY);
+                    hCanvas.ontouchstart = (e) => {
+                        e.preventDefault();
+                        for (let i = 0; i < e.touches.length; i++) {
+                            tapAt(e.touches[i].clientX, e.touches[i].clientY);
+                        }
+                    };
+
+                    spawnHeart();
+                    setTimeout(spawnHeart, 300);
+                    setTimeout(spawnHeart, 600);
+                    if (heartSpawner) clearInterval(heartSpawner);
+                    heartSpawner = setInterval(() => {
+                        if (!stage2Done && fallingList.length < 7) spawnHeart();
+                    }, 680);
+
+                    if (heartLoopId) cancelAnimationFrame(heartLoopId);
+                    loopHearts();
+                }
+
+                function spawnHeart() {
+                    if (!hCanvas) return;
+                    const colors = ['#D9536F', '#B56576', '#E5989B', '#D4AF37'];
+                    fallingList.push({
+                        x: 34 + Math.random() * Math.max(40, hCanvas.width - 68),
+                        y: -22,
+                        r: 22,
+                        vy: 1.55 + Math.random() * 0.95,
+                        phase: Math.random() * Math.PI * 2,
+                        color: colors[Math.floor(Math.random() * colors.length)]
+                    });
+                }
+
+                function onHeartCaught(x, y) {
+                    if (caughtTotal >= 10) return;
+                    const msg = reasonsList[caughtTotal];
+                    caughtTotal++;
+                    updateMeter();
+
+                    const disp = document.getElementById('reasonDisplay');
+                    disp.textContent = msg;
+                    disp.classList.remove('italic');
+
+                    popups.push({ x, y, text: `+10% ❤️`, alpha: 1 });
+
+                    if (caughtTotal >= 10) {
+                        stage2Done = true;
+                        clearInterval(heartSpawner);
+                        sfxChime();
+                        burstHearts(55);
+                        disp.innerHTML = '🎉 <strong>100% Terkumpul!</strong> Membuka kejutan utamamu...';
+                        setTimeout(() => {
+                            showScreen('screenHearts', 'screenFinal', 'Kejutan Spesial ❤️');
+                            renderFinalScreen();
+                        }, 1150);
+                    }
+                }
+
+                function updateMeter() {
+                    const pct = caughtTotal * 10;
+                    document.getElementById('loveMeterText').textContent = `${pct}% (${caughtTotal}/10)`;
+                    document.getElementById('loveMeterBar').style.width = `${pct}%`;
+                }
+
+                function loopHearts() {
+                    if (!hCtx || !hCanvas) return;
+                    hCtx.clearRect(0, 0, hCanvas.width, hCanvas.height);
+
+                    for (let i = fallingList.length - 1; i >= 0; i--) {
+                        const h = fallingList[i];
+                        h.y += h.vy;
+                        const drawX = h.x + Math.sin(h.y * 0.025 + h.phase) * 12;
+
+                        hCtx.save();
+                        hCtx.translate(drawX, h.y);
+                        hCtx.shadowColor = h.color;
+                        hCtx.shadowBlur = 12;
+                        hCtx.fillStyle = h.color;
+                        const s = h.r * 0.62;
+                        hCtx.beginPath();
+                        hCtx.moveTo(0, s * 0.35);
+                        hCtx.bezierCurveTo(-s, -s * 0.6, -s * 1.85, s * 0.55, 0, s * 1.65);
+                        hCtx.bezierCurveTo(s * 1.85, s * 0.55, s, -s * 0.6, 0, s * 0.35);
+                        hCtx.fill();
+                        hCtx.restore();
+
+                        if (h.y > hCanvas.height + 30) fallingList.splice(i, 1);
+                    }
+
+                    for (let i = popups.length - 1; i >= 0; i--) {
+                        const p = popups[i];
+                        p.y -= 1.5;
+                        p.alpha -= 0.025;
+                        hCtx.save();
+                        hCtx.globalAlpha = Math.max(0, p.alpha);
+                        hCtx.font = 'bold 14px "Plus Jakarta Sans", sans-serif';
+                        hCtx.fillStyle = '#B56576';
+                        hCtx.textAlign = 'center';
+                        hCtx.fillText(p.text, p.x, p.y);
+                        hCtx.restore();
+                        if (p.alpha <= 0) popups.splice(i, 1);
+                    }
+
+                    if (!stage2Done) heartLoopId = requestAnimationFrame(loopHearts);
+                }
+
+                /* =====================================================================
+                   7. KEJUTAN UTAMA: SURAT TYPEWRITER, KUPON, SIMPAN & WHATSAPP
+                ===================================================================== */
+                const loveLetterBody = `Hai sayang,\n\nDi ruang temaram yang hangat maupun hari-hari yang ramai, hadirmu selalu menjadi kado paling indah untukku. Melihatmu membuat segalanya terasa lebih ringan dan penuh makna.\n\nTerima kasih sudah selalu ada dan menyayangiku dengan tulus. Aku sayang kamu, hari ini dan selamanya.`;
+
+                const vouchers = [
+                    { id: 'c1', icon: '🫂', title: 'Kupon Pelukan Hangat', desc: 'Berlaku kapan saja saat kamu butuh ketenangan (unlimited).', claimed: false },
+                    { id: 'c2', icon: '🍽️', title: 'Kupon Makan Malam Spesial', desc: 'Bebas pilih menu dan tempat makan favoritmu.', claimed: false },
+                    { id: 'c3', icon: '🧋', title: 'Kupon Traktir Jajanan Manis', desc: 'Kopi, boba, atau dessert kesukaanmu langsung meluncur!', claimed: false }
+                ];
+
+                function renderFinalScreen() {
+                    renderVouchers();
+                    const el = document.getElementById('letterText');
+                    const sign = document.getElementById('letterSign');
+                    el.textContent = '';
+                    sign.classList.add('hidden');
+                    let idx = 0;
+                    const timer = setInterval(() => {
+                        if (idx < loveLetterBody.length) {
+                            el.textContent += loveLetterBody.charAt(idx++);
+                        } else {
+                            clearInterval(timer);
+                            sign.classList.remove('hidden');
+                            sign.classList.add('screen-enter');
+                        }
+                    }, 25);
+                }
+
+                function renderVouchers() {
+                    const list = document.getElementById('voucherList');
+                    list.innerHTML = '';
+                    vouchers.forEach(v => {
+                        const item = document.createElement('div');
+                        item.className = `voucher rounded-2xl p-4 cursor-pointer flex items-center justify-between gap-3 ${v.claimed ? 'claimed' : 'hover:-translate-y-0.5'}`;
+                        item.innerHTML = `
+                            <div class="flex items-start gap-3">
+                                <span class="text-2xl mt-0.5">${v.icon}</span>
+                                <div>
+                                    <h4 class="font-bold text-sm text-[#4A3B38]">${v.title}</h4>
+                                    <p class="text-xs text-[#7D6864] mt-0.5">${v.desc}</p>
+                                </div>
+                            </div>
+                            <span class="shrink-0 text-[11px] font-bold px-3 py-1 rounded-full ${v.claimed ? 'bg-[#D4AF37] text-white' : 'bg-[#FCE8EC] text-[#B56576]'}">
+                                ${v.claimed ? '✓ Diklaim' : 'Klaim'}
+                            </span>
+                        `;
+                        item.addEventListener('click', () => claimCoupon(v.id));
+                        list.appendChild(item);
+                    });
+                }
+
+                function claimCoupon(id) {
+                    const v = vouchers.find(x => x.id === id);
+                    if (!v) return;
+                    if (!v.claimed) {
+                        v.claimed = true;
+                        sfxChime();
+                        burstHearts(30);
+                        renderVouchers();
+                        openToastModal(v.icon, 'Kupon Diklaim!', `Yeay! "${v.title}" berhasil diklaim. Tunjukkan layar ini ke aku untuk langsung ditukarkan ya ❤️`);
+                    } else {
+                        openToastModal('🎟️', v.title, 'Kupon ini sudah kamu klaim dan siap digunakan kapan saja sayang!');
+                    }
+                }
+
+                document.getElementById('saveCardBtn').addEventListener('click', () => {
+                    try {
+                        const canvas = document.getElementById('exportCanvas');
+                        const ctx = canvas.getContext('2d');
+                        const W = 680, H = 900;
+                        canvas.width = W;
+                        canvas.height = H;
+
+                        ctx.fillStyle = '#FFFDFB';
+                        ctx.fillRect(0, 0, W, H);
+                        ctx.strokeStyle = '#D4AF37';
+                        ctx.lineWidth = 4;
+                        ctx.strokeRect(20, 20, W - 40, H - 40);
+
+                        const finishCard = (sourceImg) => {
+                            const ix = 50, iy = 55, iw = W - 100, ih = 670;
+                            if (sourceImg && sourceImg.width && sourceImg.height) {
+                                const scale = Math.max(iw / sourceImg.width, ih / sourceImg.height);
+                                const sw = iw / scale, sh = ih / scale;
+                                const sx = (sourceImg.width - sw) / 2, sy = (sourceImg.height - sh) / 2;
+                                ctx.drawImage(sourceImg, sx, sy, sw, sh, ix, iy, iw, ih);
+                            } else {
+                                ctx.fillStyle = '#FCE8EC';
+                                ctx.fillRect(ix, iy, iw, ih);
+                            }
+
+                            ctx.fillStyle = '#4A3B38';
+                            ctx.font = 'italic bold 34px Georgia, serif';
+                            ctx.textAlign = 'center';
+                            ctx.fillText('My Favorite Person ❤️', W / 2, 795);
+
+                            ctx.fillStyle = '#B56576';
+                            ctx.font = '600 18px sans-serif';
+                            ctx.fillText('Kamu Kado Paling Indah • Selalu & Selamanya', W / 2, 838);
+
+                            const link = document.createElement('a');
+                            link.download = 'Kartu_Kenangan_Spesial.png';
+                            link.href = canvas.toDataURL('image/png');
+                            link.click();
+                            openToastModal('📸', 'Kartu Tersimpan!', 'Kartu kenangan Polaroid sudah diunduh ke perangkatmu 💕');
+                        };
+
+                        const img = new Image();
+                        img.onload = () => finishCard(img);
+                        img.onerror = () => finishCard(null);
+                        img.src = activePhotoUrl || FALLBACK_PHOTO_URL;
+                    } catch (e) {
+                        openToastModal('📸', 'Kartu Siap!', 'Silakan screenshot layar Polaroid cantik di atas untuk menyimpannya ya ❤️');
+                    }
+                });
+
+                document.getElementById('sendWaBtn').addEventListener('click', () => {
+                    const claimed = vouchers.filter(v => v.claimed).map(v => v.title);
+                    const text = claimed.length
+                        ? `Makasih kado spesialnya sayang! ❤️ Aku mau pakai kupon: ${claimed.join(', ')} ya! 🥰`
+                        : `Makasih banyak kado spesialnya sayang! Gamenya lucu banget, aku suka ❤️🥰`;
+                    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
+                });
+
+                function openToastModal(emoji, heading, message) {
+                    document.getElementById('modalEmoji').textContent = emoji;
+                    document.getElementById('modalHeading').textContent = heading;
+                    document.getElementById('modalMessage').textContent = message;
+                    document.getElementById('toastModal').classList.remove('hidden');
+                }
+
+                document.getElementById('closeModalBtn').addEventListener('click', () => {
+                    document.getElementById('toastModal').classList.add('hidden');
+                });
+            } catch (err) {
+                const welcome = document.getElementById('screenWelcome');
+                if (welcome) welcome.classList.remove('hidden');
+            }
+        });
     </script>
 </body>
 </html>
